@@ -1,0 +1,25 @@
+{
+    /**
+     * Configuration to use MySQL or MariaDB instead of the default
+     * SQLite back-end of Orthanc.
+     **/
+    "MySQL" : {
+        // Enable the use of MySQL to store the Orthanc index?
+        // GANTI JADI TRUE
+        "EnableIndex" : true,
+
+        // Enable the use of MySQL to store the DICOM files?
+        // TETAP FALSE (File disimpan di C:\DICOMDATA agar database ringan)
+        "EnableStorage" : false,
+
+        // Parameters of the MySQL database
+        "Host" : "localhost",
+        "Port" : 3306,
+        "Database" : "nexiadicom",
+        "Username" : "root",
+        "Password" : "nexia",
+
+        // Optional: Disable the locking of the MySQL database
+        "Lock" : false
+    }
+}
